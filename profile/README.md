@@ -82,7 +82,7 @@ free to play and funded by local partners and paid tools — not by selling rank
 
 ## Get in touch
 
-- General, media and community: **social@civic-perks.org**
-- Business and partnerships: **business@civic-perks.org**
-- Privacy and data requests: **privacy@civic-perks.org**
+- General, media and community: **social @ civic-perks.org**
+- Business and partnerships: **business @ civic-perks.org**
+- Privacy and data requests: **privacy @ civic-perks.org**
 - Security reports: see [security.txt](https://civic-perks.org/.well-known/security.txt)
