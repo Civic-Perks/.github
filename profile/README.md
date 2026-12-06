@@ -1,88 +1,81 @@
 # Civic Perks
 
-**Make every walk count.** A free civic map game that turns an ordinary neighbourhood walk into a
-verified, shared record of what needs fixing, what already helps, and what is worth keeping.
+**Make every walk count.** A free civic map game on **OpenStreetMap**: you walk your neighbourhood,
+confirm what is already mapped, add what is missing, correct what is wrong — and every one of those
+actions makes the open map better for everyone.
 
-[**civic-perks.org**](https://civic-perks.org) · [About the project](https://civic-perks.org/about) ·
-[How it works](https://civic-perks.org/documentation)
+[**civic-perks.org**](https://civic-perks.org) · [How it works](https://civic-perks.org/documentation) ·
+[About](https://civic-perks.org/about)
 
 ---
 
-## The problem
+## Three ways to help, one account
 
-Most people notice the same things on the same streets every day: the broken light, the blocked
-drain, the bench that vanished, the shortcut that floods. That knowledge almost never leaves the
-person who has it. Formal reporting is slow, one-directional and mostly invisible, so the same
-observations are made again and again, by people who never learn whether anything happened.
+Civic Perks runs on contributions. There is exactly one condition to make them: **sign in with
+Google**. That is the whole gate — no invite, no application, no editor role to request. Signed in, you
+can do all three of these.
 
-Civic Perks is an attempt at the missing feedback loop.
+### 1. Confirm the places that are already there
 
-## What you can do with it
+The map you walk is real OpenStreetMap data. When you stand in front of a pharmacy, a water fountain,
+a bench, a shelter, a defibrillator, a lift — you can confirm it is there, still open, still correct.
+Confirmation is the cheapest and most valuable edit there is: it is the difference between a place that
+was mapped once in 2019 and a place a stranger can trust today.
 
-- **Walk, spot, report.** Drop a pin on the map where something is wrong, or where something good
-  already exists. Every category runs from hazard to resource to the things worth protecting.
-- **Confirm what other people found.** A report becomes trustworthy when neighbours agree with it,
-  not when one person says so. Confidence, status and history are visible on the map.
-- **Read a street as a whole.** Hexagonal zones collect the votes around them, so a block reads as
-  safe or difficult rather than as a scatter of unrelated dots.
-- **Earn for the walk.** Progress is fixed and predictable — no loot boxes, no randomised XP. Walking,
-  reporting and confirming earn credits.
-- **Spend them nearby.** Credits leave the game only as a voucher at a local partner, who honours it
-  and is settled for it. They cannot be bought from us, transferred between accounts, or cashed out.
-- **Get something that outlasts the app.** A weekly report can be issued as a verifiable record with
-  its own public page and QR code, so a walk can be shown to a council, a school or an employer
-  without asking anyone to trust a screenshot.
-- **Give a council the same map.** A participating council sees the hazard reports in its own area,
-  and can mark what it has scheduled or fixed — closing the loop the walk started.
+### 2. Add the places nobody has mapped yet
 
-## Why it is built the way it is
+If a shop, a service, a crossing, a ramp, a bin or a landmark exists on the ground and not on the map,
+you create it. Pick the category, place it where you are standing, name it, and it enters the shared
+record with your confirmation behind it.
 
-**Reporting is not paywalled.** The map, adding pins, confirming them and the shared record are free.
-A paid tier changes how far the map reaches and how a report can be exported; it never decides who
-gets to report.
+### 3. Correct and enrich what exists
 
-**Credits are a closed loop.** No cash-out, no credit trading, no sale of credits by Civic Perks. A
-partner funds the voucher it honours, so the reward is backed by a real local business rather than by
-a promise.
+Walk past a place and you can update it: opening hours, accessibility, a phone number, whether it takes
+cards, whether the entrance is step-free, whether it is closed for good. Each detail you add is a real
+OpenStreetMap tag, and it is what makes the map useful to a wheelchair user, a parent, a courier or a
+council.
 
-**The record is checkable by anyone.** The credit ledger has a public audit page that shows amounts,
-times and hashes — no account ids, no coordinates, no balance per person. A verification page answers
-for a single report without revealing who wrote it.
+**What lands on OpenStreetMap.** Your confirmations, new places and field updates are published as
+OpenStreetMap data, under the ODbL and with the attribution the licence requires. Nothing you contribute
+is locked into Civic Perks: it is the open map, improved.
 
-**Privacy is a design constraint, not a settings screen.** No card data ever reaches the app. No
-location history is stored. Document openings are counted by day, page and device class, never by
-address. There are no advertising trackers, and personal data is not a product.
+## Translate the app and every public page
 
-**It runs in a browser, not an app store.** Civic Perks is a phone-first web app: it opens from a link
-and can be added to a home screen. There is no install barrier, no store review between a fix and its
-users, and no second codebase to keep honest.
+All of the interface and all of the public links are translatable — the map screens, the sheets, the
+alerts, the documentation, the legal desk, the about and support pages. Seventeen languages ship today;
+the gaps are visible in the app, and a signed-in account is all you need to close one.
 
-## Under the hood
+You do not have to be a developer. If you speak the language and you know the street vocabulary a
+neighbourhood actually uses, you are the person this needs.
 
-- **Client:** a phone-framed single-page app, dark by default, no framework, served as static files.
-- **Map:** OpenStreetMap raster tiles drawn with a locally vendored Leaflet. No map API key, and the
-  attribution stays on screen.
-- **Identity:** Google Sign-In. The server verifies the token and takes the account from it; it never
-  trusts a name sent in a request body.
-- **Server:** a Cloudflare Worker with static assets, one small API, and the stored state a shared map
-  needs.
-- **Languages:** the interface and the public pages are translated, with right-to-left layouts where
-  the language needs one.
-- **Source:** MIT-licensed.
+## Quizzes are public, and they get better the same way
 
-## Where it stands
+The question bank behind the walks is published openly: it is built from the map and from open
+reference data, never typed by hand, and it is readable by anyone. Like the translations, it is meant to
+be improved by the people who use it — a question that reads badly, a place name in the wrong script, an
+answer that is no longer true. Send the correction with the question in it and it goes back into the
+bank.
 
-A running prototype, not a finished product. The walk, the report, the confirmation, the credit loop,
-the partner voucher and the verifiable report all work today; the council side is a pilot surface, and
-the city coverage starts where the first walks did. The honest status is on the
-[about page](https://civic-perks.org/about).
+## Send us an OpenStreetMap cell
 
-Civic Perks is an independent, for-profit civic technology project based in Porto, Portugal. It is
-free to play and funded by local partners and paid tools — not by selling rank, XP or personal data.
+We accept **OSM cells in JSON format only**, and we update each one as soon as we can — a reviewed cell
+becomes part of the shared map, not a file that sits in an inbox. Anything in another format (PDF,
+screenshot, spreadsheet, shapefile, a link to a download) cannot be applied and will be returned with
+that sentence rather than silently dropped.
+
+Send the file, with the area it covers, to **social @ civicperks.org**.
+
+## What we will not do with your work
+
+The map stays free to read and free to repair. Reporting is never paywalled, credits are never sold,
+and no personal data is the product. There are no advertising trackers on the app.
 
 ## Get in touch
 
-- General, media and community: **social @ civic-perks.org**
-- Business and partnerships: **business @ civic-perks.org**
-- Privacy and data requests: **privacy @ civic-perks.org**
-- Security reports: see [security.txt](https://civic-perks.org/.well-known/security.txt)
+- General, media, community, cells and corrections: **social @ civicperks.org**
+- Business and partnerships: **business @ civicperks.org**
+- Privacy and data requests: **privacy @ civicperks.org**
+- Security reports: [security.txt](https://civic-perks.org/.well-known/security.txt)
+
+Civic Perks is an independent civic technology project, based in Porto, Portugal. Free to play, funded
+by local partners and paid tools.
