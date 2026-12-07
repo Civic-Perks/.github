@@ -149,7 +149,7 @@ The invitation is one page: [Partner note](PARTNER-NOTE.md) for the shape of a p
 
 ## Where Civic Perks is mapped
 
-**77 countries are mapped today** — 8,886,806 named places cut from OpenStreetMap and published country by country, cells
+**79 countries are mapped today** — 8,890,017 named places cut from OpenStreetMap and published country by country, cells
 included. Mapping a new country is a data job, not a new app: the country's extract is cut, its cells
 are published with it, and the walk there is answered from our own data instead of a live lookup.
 **The mapping of new countries is happening now**, country by country, and the list below is the
@@ -219,6 +219,7 @@ generated truth of what is done.
 | Luxembourg (`LU`) | 14,628 | [data](https://github.com/Civic-Perks/civic-perks-osm-lu) | [law](COUNTRY-LU.md) |
 | Malta (`MT`) | 24,766 | [data](https://github.com/Civic-Perks/civic-perks-osm-mt) | [law](COUNTRY-MT.md) |
 | Mexico (`MX`) | 694,929 | [data](https://github.com/Civic-Perks/civic-perks-osm-mx) | [law](COUNTRY-MX.md) |
+| Monaco (`MC`) | 2,890 | [data](https://github.com/Civic-Perks/civic-perks-osm-mc) | [law](COUNTRY-MC.md) |
 | Mozambique (`MZ`) | 31,164 | [data](https://github.com/Civic-Perks/civic-perks-osm-mz) | [law](COUNTRY-MZ.md) |
 | Nicaragua (`NI`) | 60,124 | [data](https://github.com/Civic-Perks/civic-perks-osm-ni) | [law](COUNTRY-NI.md) |
 | Panama (`PA`) | 45,548 | [data](https://github.com/Civic-Perks/civic-perks-osm-pa) | [law](COUNTRY-PA.md) |
@@ -231,6 +232,7 @@ generated truth of what is done.
 | Sao Tome and Principe (`ST`) | 1,205 | [data](https://github.com/Civic-Perks/civic-perks-osm-st) | [law](COUNTRY-ST.md) |
 | Spain (`ES`) | 2,604,532 | [data](https://github.com/Civic-Perks/civic-perks-osm-es) | [law](COUNTRY-ES.md) |
 | Switzerland (`CH`) | 202,210 | [data](https://github.com/Civic-Perks/civic-perks-osm-ch) | [law](COUNTRY-CH.md) |
+| Tokelau (`TK`) | 321 | [data](https://github.com/Civic-Perks/civic-perks-osm-tk) | [law](COUNTRY-TK.md) |
 | United Arab Emirates (`AE`) | 47,450 | [data](https://github.com/Civic-Perks/civic-perks-osm-ae) | [law](COUNTRY-AE.md) |
 | Uruguay (`UY`) | 41,953 | [data](https://github.com/Civic-Perks/civic-perks-osm-uy) | [law](COUNTRY-UY.md) |
 | Venezuela (`VE`) | 123,928 | [data](https://github.com/Civic-Perks/civic-perks-osm-ve) | [law](COUNTRY-VE.md) |
