@@ -1,4 +1,4 @@
-# The OSM repositories, and how to fetch one
+# Every OSM repository, and how to fetch one
 
 104 repositories under `Civic-Perks`, 101 countries, 9,318,336 named places and 1,098,420 place cells. **Generated 2026-12-07** from the GitHub API; the machine-readable list is `data/osm-repositories.json`.
 
@@ -88,7 +88,7 @@ a second country.
 | KM | 1 | [civic-perks-osm-km](https://github.com/Civic-Perks/civic-perks-osm-km) | 2,228 | 301 | 1 | 284 | — |
 | LI | 1 | [civic-perks-osm-li](https://github.com/Civic-Perks/civic-perks-osm-li) | 1,003 | 110 | 1 | 122 | 82 KB |
 | LU | 1 | [civic-perks-osm-lu](https://github.com/Civic-Perks/civic-perks-osm-lu) | 14,628 | 0 | 2 | — | 1,707 KB |
-| MC | 1 | [civic-perks-osm-mc](https://github.com/Civic-Perks/civic-perks-osm-mc) | 2,890 | 12 | 1 | 11 | — |
+| MC | 1 | [civic-perks-osm-mc](https://github.com/Civic-Perks/civic-perks-osm-mc) | 2,890 | 12 | 1 | 11 | 110 KB |
 | MG | 1 | [civic-perks-osm-mg](https://github.com/Civic-Perks/civic-perks-osm-mg) | 51,042 | 21,763 | 5 | 8,837 | — |
 | ML | 1 | [civic-perks-osm-ml](https://github.com/Civic-Perks/civic-perks-osm-ml) | 48,467 | 19,110 | 4 | 13,070 | — |
 | MQ | 1 | [civic-perks-osm-mq](https://github.com/Civic-Perks/civic-perks-osm-mq) | 11,730 | 679 | 1 | 821 | — |
@@ -113,7 +113,7 @@ a second country.
 | SV | 1 | [civic-perks-osm-sv](https://github.com/Civic-Perks/civic-perks-osm-sv) | 40,050 | 5,147 | 4 | 3,922 | 2,393 KB |
 | TD | 1 | [civic-perks-osm-td](https://github.com/Civic-Perks/civic-perks-osm-td) | 26,680 | 22,671 | 3 | 12,310 | — |
 | TG | 1 | [civic-perks-osm-tg](https://github.com/Civic-Perks/civic-perks-osm-tg) | 37,117 | 1,891 | 3 | 3,816 | — |
-| TK | 1 | [civic-perks-osm-tk](https://github.com/Civic-Perks/civic-perks-osm-tk) | 321 | 22 | 1 | 105 | — |
+| TK | 1 | [civic-perks-osm-tk](https://github.com/Civic-Perks/civic-perks-osm-tk) | 321 | 22 | 1 | 105 | 32 KB |
 | TL | 1 | [civic-perks-osm-tl](https://github.com/Civic-Perks/civic-perks-osm-tl) | 7,131 | 2,865 | 1 | 1,322 | 582 KB |
 | UY | 1 | [civic-perks-osm-uy](https://github.com/Civic-Perks/civic-perks-osm-uy) | 41,953 | 2,663 | 4 | 5,458 | 2,661 KB |
 | VE | 1 | [civic-perks-osm-ve](https://github.com/Civic-Perks/civic-perks-osm-ve) | 123,928 | 38,595 | 11 | 23,100 | 8,997 KB |
