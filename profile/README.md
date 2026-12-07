@@ -134,7 +134,7 @@ Civic Perks is built so a partner can help without owning the app or the data:
 
 The invitation is one page: [Partner note](PARTNER-NOTE.md) for the shape of a partnership,
 [Business readiness](BUSINESS-READINESS.md) for what is already built, and the
-[fundraising material](fundraising/one-pager.md) for the numbers.
+[support and donations](https://civic-perks.org/support) for the numbers.
 
 ## Repositories
 
