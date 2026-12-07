@@ -1,6 +1,6 @@
 # Countries, cells and the law
 
-**80 countries are mapped today.** Each one has its own cut of OpenStreetMap places, its
+**101 countries are mapped today.** Each one has its own cut of OpenStreetMap places, its
 own repository with that country's cells, and its own page with the legal material worth reading
 before the app is offered there. New countries are being cut now: the list below refreshes itself when
 a country is set up, and the whole tree is rebuilt by `npm run countries:coverage`.
@@ -53,10 +53,12 @@ is not mapped still opens the app; it just costs a live lookup per view.
 | Cameroon | CM | national data-protection law | 63,091 | [Civic-Perks/civic-perks-osm-cm](https://github.com/Civic-Perks/civic-perks-osm-cm) | [Legal notes](COUNTRY-CM.md) |
 | Cape Verde | CV | national data-protection law | 3,416 | [Civic-Perks/civic-perks-osm-cv](https://github.com/Civic-Perks/civic-perks-osm-cv) | [Legal notes](COUNTRY-CV.md) |
 | Central African Republic | CF | national data-protection law | 2,121 | [Civic-Perks/civic-perks-osm-cf](https://github.com/Civic-Perks/civic-perks-osm-cf) | [Legal notes](COUNTRY-CF.md) |
+| Chad | TD | national data-protection law | 26,680 | [Civic-Perks/civic-perks-osm-td](https://github.com/Civic-Perks/civic-perks-osm-td) | [Legal notes](COUNTRY-TD.md) |
 | Chile | CL | Ley 19.628 on the protection of private life | 130,596 | [Civic-Perks/civic-perks-osm-cl](https://github.com/Civic-Perks/civic-perks-osm-cl) | [Legal notes](COUNTRY-CL.md) |
 | Christmas Island | CX | national data-protection law | 68 | [Civic-Perks/civic-perks-osm-cx](https://github.com/Civic-Perks/civic-perks-osm-cx) | [Legal notes](COUNTRY-CX.md) |
 | Cocos (Keeling) Islands | CC | national data-protection law | 33 | [Civic-Perks/civic-perks-osm-cc](https://github.com/Civic-Perks/civic-perks-osm-cc) | [Legal notes](COUNTRY-CC.md) |
 | Colombia | CO | Ley 1581 de 2012 | 176,401 | [Civic-Perks/civic-perks-osm-co](https://github.com/Civic-Perks/civic-perks-osm-co) | [Legal notes](COUNTRY-CO.md) |
+| Comores | KM | national data-protection law | 2,228 | [Civic-Perks/civic-perks-osm-km](https://github.com/Civic-Perks/civic-perks-osm-km) | [Legal notes](COUNTRY-KM.md) |
 | Congo (Republic/Brazzaville) | CG | national data-protection law | 5,011 | [Civic-Perks/civic-perks-osm-cg](https://github.com/Civic-Perks/civic-perks-osm-cg) | [Legal notes](COUNTRY-CG.md) |
 | Cook Islands | CK | national data-protection law | 537 | [Civic-Perks/civic-perks-osm-ck](https://github.com/Civic-Perks/civic-perks-osm-ck) | [Legal notes](COUNTRY-CK.md) |
 | Costa Rica | CR | Ley 8968 on the protection of the person against the processing of personal data | 60,575 | [Civic-Perks/civic-perks-osm-cr](https://github.com/Civic-Perks/civic-perks-osm-cr) | [Legal notes](COUNTRY-CR.md) |
@@ -65,37 +67,56 @@ is not mapped still opens the app; it just costs a live lookup per view.
 | Cyprus | CY | European Union — the GDPR applies in full | 24,915 | [Civic-Perks/civic-perks-osm-cy](https://github.com/Civic-Perks/civic-perks-osm-cy) | [Legal notes](COUNTRY-CY.md) |
 | Czech Republic | CZ | European Union — the GDPR applies in full | 224,108 | [Civic-Perks/civic-perks-osm-cz](https://github.com/Civic-Perks/civic-perks-osm-cz) | [Legal notes](COUNTRY-CZ.md) |
 | Democratic Republic of the Congo | CD | national data-protection law | 27,918 | [Civic-Perks/civic-perks-osm-cd](https://github.com/Civic-Perks/civic-perks-osm-cd) | [Legal notes](COUNTRY-CD.md) |
+| Djibouti | DJ | national data-protection law | 6,632 | [Civic-Perks/civic-perks-osm-dj](https://github.com/Civic-Perks/civic-perks-osm-dj) | [Legal notes](COUNTRY-DJ.md) |
 | Dominican Republic | DO | Ley 172-13 on personal data | 51,137 | [Civic-Perks/civic-perks-osm-do](https://github.com/Civic-Perks/civic-perks-osm-do) | [Legal notes](COUNTRY-DO.md) |
 | East Timor | TL | national data-protection law | 7,131 | [Civic-Perks/civic-perks-osm-tl](https://github.com/Civic-Perks/civic-perks-osm-tl) | [Legal notes](COUNTRY-TL.md) |
 | Ecuador | EC | Organic Law on Personal Data Protection (2021) | 201,003 | [Civic-Perks/civic-perks-osm-ec](https://github.com/Civic-Perks/civic-perks-osm-ec) | [Legal notes](COUNTRY-EC.md) |
 | El Salvador | SV | national data-protection law | 40,050 | [Civic-Perks/civic-perks-osm-sv](https://github.com/Civic-Perks/civic-perks-osm-sv) | [Legal notes](COUNTRY-SV.md) |
 | Equatorial Guinea | GQ | national data-protection law | 2,265 | [Civic-Perks/civic-perks-osm-gq](https://github.com/Civic-Perks/civic-perks-osm-gq) | [Legal notes](COUNTRY-GQ.md) |
+| French Guiana | GF | national data-protection law | 12,725 | [Civic-Perks/civic-perks-osm-gf](https://github.com/Civic-Perks/civic-perks-osm-gf) | [Legal notes](COUNTRY-GF.md) |
+| Gabon | GA | national data-protection law | 8,372 | [Civic-Perks/civic-perks-osm-ga](https://github.com/Civic-Perks/civic-perks-osm-ga) | [Legal notes](COUNTRY-GA.md) |
+| Guadeloupe | GP | national data-protection law | 18,970 | [Civic-Perks/civic-perks-osm-gp](https://github.com/Civic-Perks/civic-perks-osm-gp) | [Legal notes](COUNTRY-GP.md) |
 | Guatemala | GT | national data-protection law | 58,436 | [Civic-Perks/civic-perks-osm-gt](https://github.com/Civic-Perks/civic-perks-osm-gt) | [Legal notes](COUNTRY-GT.md) |
 | Guinea-Bissau | GW | national data-protection law | 2,236 | [Civic-Perks/civic-perks-osm-gw](https://github.com/Civic-Perks/civic-perks-osm-gw) | [Legal notes](COUNTRY-GW.md) |
+| Haiti | HT | national data-protection law | 42,559 | [Civic-Perks/civic-perks-osm-ht](https://github.com/Civic-Perks/civic-perks-osm-ht) | [Legal notes](COUNTRY-HT.md) |
 | Honduras | HN | national data-protection law | 33,778 | [Civic-Perks/civic-perks-osm-hn](https://github.com/Civic-Perks/civic-perks-osm-hn) | [Legal notes](COUNTRY-HN.md) |
+| Île de Clipperton | PF | national data-protection law | 19 | [Civic-Perks/civic-perks-osm-pf](https://github.com/Civic-Perks/civic-perks-osm-pf) | [Legal notes](COUNTRY-PF.md) |
 | Ivory Coast | CI | national data-protection law | 52,117 | [Civic-Perks/civic-perks-osm-ci](https://github.com/Civic-Perks/civic-perks-osm-ci) | [Legal notes](COUNTRY-CI.md) |
 | Liechtenstein | LI | European Economic Area — the GDPR applies through the EEA agreement | 1,003 | [Civic-Perks/civic-perks-osm-li](https://github.com/Civic-Perks/civic-perks-osm-li) | [Legal notes](COUNTRY-LI.md) |
 | Luxembourg | LU | European Union — the GDPR applies in full | 14,628 | [Civic-Perks/civic-perks-osm-lu](https://github.com/Civic-Perks/civic-perks-osm-lu) | [Legal notes](COUNTRY-LU.md) |
+| Madagascar | MG | national data-protection law | 51,042 | [Civic-Perks/civic-perks-osm-mg](https://github.com/Civic-Perks/civic-perks-osm-mg) | [Legal notes](COUNTRY-MG.md) |
+| Mali | ML | national data-protection law | 48,467 | [Civic-Perks/civic-perks-osm-ml](https://github.com/Civic-Perks/civic-perks-osm-ml) | [Legal notes](COUNTRY-ML.md) |
 | Malta | MT | European Union — the GDPR applies in full | 24,766 | [Civic-Perks/civic-perks-osm-mt](https://github.com/Civic-Perks/civic-perks-osm-mt) | [Legal notes](COUNTRY-MT.md) |
+| Martinique | MQ | national data-protection law | 11,730 | [Civic-Perks/civic-perks-osm-mq](https://github.com/Civic-Perks/civic-perks-osm-mq) | [Legal notes](COUNTRY-MQ.md) |
+| Mayotte | YT | national data-protection law | 11,224 | [Civic-Perks/civic-perks-osm-yt](https://github.com/Civic-Perks/civic-perks-osm-yt) | [Legal notes](COUNTRY-YT.md) |
 | Mexico | MX | Ley Federal de Protección de Datos Personales en Posesión de los Particulares | 694,929 | [Civic-Perks/civic-perks-osm-mx](https://github.com/Civic-Perks/civic-perks-osm-mx) | [Legal notes](COUNTRY-MX.md) |
 | Monaco | MC | national data-protection law | 2,890 | [Civic-Perks/civic-perks-osm-mc](https://github.com/Civic-Perks/civic-perks-osm-mc) | [Legal notes](COUNTRY-MC.md) |
 | Mozambique | MZ | national data-protection law | 31,164 | [Civic-Perks/civic-perks-osm-mz](https://github.com/Civic-Perks/civic-perks-osm-mz) | [Legal notes](COUNTRY-MZ.md) |
+| New Caledonia | NC | national data-protection law | 20,697 | [Civic-Perks/civic-perks-osm-nc](https://github.com/Civic-Perks/civic-perks-osm-nc) | [Legal notes](COUNTRY-NC.md) |
 | Nicaragua | NI | national data-protection law | 60,124 | [Civic-Perks/civic-perks-osm-ni](https://github.com/Civic-Perks/civic-perks-osm-ni) | [Legal notes](COUNTRY-NI.md) |
+| Niger | NE | national data-protection law | 29,330 | [Civic-Perks/civic-perks-osm-ne](https://github.com/Civic-Perks/civic-perks-osm-ne) | [Legal notes](COUNTRY-NE.md) |
 | Panama | PA | Ley 81 de 2019 on data protection | 45,548 | [Civic-Perks/civic-perks-osm-pa](https://github.com/Civic-Perks/civic-perks-osm-pa) | [Legal notes](COUNTRY-PA.md) |
 | Paraguay | PY | Ley 6534 on the protection of personal data | 84,672 | [Civic-Perks/civic-perks-osm-py](https://github.com/Civic-Perks/civic-perks-osm-py) | [Legal notes](COUNTRY-PY.md) |
 | People's Republic of China | CN | Personal Information Protection Law (PIPL) | 469,917 | [Civic-Perks/civic-perks-osm-cn](https://github.com/Civic-Perks/civic-perks-osm-cn) | [Legal notes](COUNTRY-CN.md) |
 | Peru | PE | Ley 29733 on Personal Data Protection | 319,960 | [Civic-Perks/civic-perks-osm-pe](https://github.com/Civic-Perks/civic-perks-osm-pe) | [Legal notes](COUNTRY-PE.md) |
 | Portugal | PT | European Union — the GDPR applies in full | 654,300 | [Civic-Perks/civic-perks-osm-pt](https://github.com/Civic-Perks/civic-perks-osm-pt) | [Legal notes](COUNTRY-PT.md) |
 | Puerto Rico | PR | national data-protection law | 61,620 | [Civic-Perks/civic-perks-osm-pr](https://github.com/Civic-Perks/civic-perks-osm-pr) | [Legal notes](COUNTRY-PR.md) |
+| Réunion | RE | national data-protection law | 34,251 | [Civic-Perks/civic-perks-osm-re](https://github.com/Civic-Perks/civic-perks-osm-re) | [Legal notes](COUNTRY-RE.md) |
+| Rwanda | RW | national data-protection law | 9,963 | [Civic-Perks/civic-perks-osm-rw](https://github.com/Civic-Perks/civic-perks-osm-rw) | [Legal notes](COUNTRY-RW.md) |
 | Saint Barthélemy | BL | national data-protection law | 359 | [Civic-Perks/civic-perks-osm-bl](https://github.com/Civic-Perks/civic-perks-osm-bl) | [Legal notes](COUNTRY-BL.md) |
+| Saint Pierre and Miquelon | PM | national data-protection law | 4,931 | [Civic-Perks/civic-perks-osm-pm](https://github.com/Civic-Perks/civic-perks-osm-pm) | [Legal notes](COUNTRY-PM.md) |
 | Sao Tome and Principe | ST | national data-protection law | 1,205 | [Civic-Perks/civic-perks-osm-st](https://github.com/Civic-Perks/civic-perks-osm-st) | [Legal notes](COUNTRY-ST.md) |
 | Senegal | SN | national data-protection law | 42,563 | [Civic-Perks/civic-perks-osm-sn](https://github.com/Civic-Perks/civic-perks-osm-sn) | [Legal notes](COUNTRY-SN.md) |
+| Seychelles | SC | national data-protection law | 4,581 | [Civic-Perks/civic-perks-osm-sc](https://github.com/Civic-Perks/civic-perks-osm-sc) | [Legal notes](COUNTRY-SC.md) |
 | Spain | ES | European Union — the GDPR applies in full | 2,604,532 | [Civic-Perks/civic-perks-osm-es](https://github.com/Civic-Perks/civic-perks-osm-es) | [Legal notes](COUNTRY-ES.md) |
 | Switzerland | CH | Federal Act on Data Protection (FADP) | 202,210 | [Civic-Perks/civic-perks-osm-ch](https://github.com/Civic-Perks/civic-perks-osm-ch) | [Legal notes](COUNTRY-CH.md) |
+| Togo | TG | national data-protection law | 37,117 | [Civic-Perks/civic-perks-osm-tg](https://github.com/Civic-Perks/civic-perks-osm-tg) | [Legal notes](COUNTRY-TG.md) |
 | Tokelau | TK | national data-protection law | 321 | [Civic-Perks/civic-perks-osm-tk](https://github.com/Civic-Perks/civic-perks-osm-tk) | [Legal notes](COUNTRY-TK.md) |
 | United Arab Emirates | AE | Personal Data Protection Law (Federal Decree-Law 45/2021) | 47,450 | [Civic-Perks/civic-perks-osm-ae](https://github.com/Civic-Perks/civic-perks-osm-ae) | [Legal notes](COUNTRY-AE.md) |
 | Uruguay | UY | Ley 18.331 on the Protection of Personal Data | 41,953 | [Civic-Perks/civic-perks-osm-uy](https://github.com/Civic-Perks/civic-perks-osm-uy) | [Legal notes](COUNTRY-UY.md) |
+| Vanuatu | VU | national data-protection law | 3,729 | [Civic-Perks/civic-perks-osm-vu](https://github.com/Civic-Perks/civic-perks-osm-vu) | [Legal notes](COUNTRY-VU.md) |
 | Venezuela | VE | national data-protection law | 123,928 | [Civic-Perks/civic-perks-osm-ve](https://github.com/Civic-Perks/civic-perks-osm-ve) | [Legal notes](COUNTRY-VE.md) |
+| Wallis et Futuna | WF | national data-protection law | 509 | [Civic-Perks/civic-perks-osm-wf](https://github.com/Civic-Perks/civic-perks-osm-wf) | [Legal notes](COUNTRY-WF.md) |
 
 ## The legal shape of the whole thing
 
