@@ -93,7 +93,8 @@ Civic Perks is not a country-by-country product: the same app opens anywhere Ope
 What changes by country is what the app can answer from its own data instead of a live lookup, and
 that is a data job we are doing now — every country already cut keeps its own places and its own cells,
 and **the mapping of new countries continues country by country**. The table below is generated from
-the published cuts; when one more country is ready, it appears there without anyone editing a list.
+the published cuts; when one more country is ready, it appears there without anyone editing a list, and the same catalogue is served live at
+[`/api/countries`](https://civic-perks.org/api/countries).
 
 What is not claimed: the app is a public website, offered in fourteen languages, operated from one
 place. It does not yet have a local company, a local support line or a local data-protection
