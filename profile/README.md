@@ -149,7 +149,7 @@ The invitation is one page: [Partner note](PARTNER-NOTE.md) for the shape of a p
 
 ## Where Civic Perks is mapped
 
-**79 countries are mapped today** — 8,890,017 named places cut from OpenStreetMap and published country by country, cells
+**80 countries are mapped today** — 8,932,580 named places cut from OpenStreetMap and published country by country, cells
 included. Mapping a new country is a data job, not a new app: the country's extract is cut, its cells
 are published with it, and the walk there is answered from our own data instead of a live lookup.
 **The mapping of new countries is happening now**, country by country, and the list below is the
@@ -230,6 +230,7 @@ generated truth of what is done.
 | Puerto Rico (`PR`) | 61,620 | [data](https://github.com/Civic-Perks/civic-perks-osm-pr) | [law](COUNTRY-PR.md) |
 | Saint Barthélemy (`BL`) | 359 | [data](https://github.com/Civic-Perks/civic-perks-osm-bl) | [law](COUNTRY-BL.md) |
 | Sao Tome and Principe (`ST`) | 1,205 | [data](https://github.com/Civic-Perks/civic-perks-osm-st) | [law](COUNTRY-ST.md) |
+| Senegal (`SN`) | 42,563 | [data](https://github.com/Civic-Perks/civic-perks-osm-sn) | [law](COUNTRY-SN.md) |
 | Spain (`ES`) | 2,604,532 | [data](https://github.com/Civic-Perks/civic-perks-osm-es) | [law](COUNTRY-ES.md) |
 | Switzerland (`CH`) | 202,210 | [data](https://github.com/Civic-Perks/civic-perks-osm-ch) | [law](COUNTRY-CH.md) |
 | Tokelau (`TK`) | 321 | [data](https://github.com/Civic-Perks/civic-perks-osm-tk) | [law](COUNTRY-TK.md) |
