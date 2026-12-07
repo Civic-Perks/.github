@@ -1,6 +1,6 @@
 # Countries, cells and the law
 
-**79 countries are mapped today.** Each one has its own cut of OpenStreetMap places, its
+**80 countries are mapped today.** Each one has its own cut of OpenStreetMap places, its
 own repository with that country's cells, and its own page with the legal material worth reading
 before the app is offered there. New countries are being cut now: the list below refreshes itself when
 a country is set up, and the whole tree is rebuilt by `npm run countries:coverage`.
@@ -89,6 +89,7 @@ is not mapped still opens the app; it just costs a live lookup per view.
 | Puerto Rico | PR | national data-protection law | 61,620 | [Civic-Perks/civic-perks-osm-pr](https://github.com/Civic-Perks/civic-perks-osm-pr) | [Legal notes](COUNTRY-PR.md) |
 | Saint Barthélemy | BL | national data-protection law | 359 | [Civic-Perks/civic-perks-osm-bl](https://github.com/Civic-Perks/civic-perks-osm-bl) | [Legal notes](COUNTRY-BL.md) |
 | Sao Tome and Principe | ST | national data-protection law | 1,205 | [Civic-Perks/civic-perks-osm-st](https://github.com/Civic-Perks/civic-perks-osm-st) | [Legal notes](COUNTRY-ST.md) |
+| Senegal | SN | national data-protection law | 42,563 | [Civic-Perks/civic-perks-osm-sn](https://github.com/Civic-Perks/civic-perks-osm-sn) | [Legal notes](COUNTRY-SN.md) |
 | Spain | ES | European Union — the GDPR applies in full | 2,604,532 | [Civic-Perks/civic-perks-osm-es](https://github.com/Civic-Perks/civic-perks-osm-es) | [Legal notes](COUNTRY-ES.md) |
 | Switzerland | CH | Federal Act on Data Protection (FADP) | 202,210 | [Civic-Perks/civic-perks-osm-ch](https://github.com/Civic-Perks/civic-perks-osm-ch) | [Legal notes](COUNTRY-CH.md) |
 | Tokelau | TK | national data-protection law | 321 | [Civic-Perks/civic-perks-osm-tk](https://github.com/Civic-Perks/civic-perks-osm-tk) | [Legal notes](COUNTRY-TK.md) |
