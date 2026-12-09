@@ -1,6 +1,6 @@
 # Portugal (PT) — legal notes for Civic Perks
 
-[← Every country](COUNTRIES.md) · **Mapped here:** 654,300 named places (cut 2026-12-05) · **Data:** [Civic-Perks/civic-perks-osm-pt](https://github.com/Civic-Perks/civic-perks-osm-pt)
+[← Every country](COUNTRIES.md) · **Mapped here:** 654,676 named places (cut 2026-12-08) · **Data:** [Civic-Perks/civic-perks-osm-pt](https://github.com/Civic-Perks/civic-perks-osm-pt)
 
 ## What Civic Perks does in this country
 
@@ -33,7 +33,7 @@ public website, the map data is OpenStreetMap's, and the scout's own device hold
 
 ## Why Civic Perks is a solution here
 
-- **It gives this country's map back to its streets.** The 654,300 named places already published here are OpenStreetMap's; Civic Perks is the way a resident keeps
+- **It gives this country's map back to its streets.** The 654,676 named places already published here are OpenStreetMap's; Civic Perks is the way a resident keeps
   them true on a walk, without an editor, an account on another service, or a laptop.
 - **It collects almost nothing.** A Google sign-in identifies the scout; the walk stays on the phone;
   a shared place carries a public name, a position and a note, and only that. There is no profile
@@ -74,12 +74,12 @@ The invitation and the numbers are on the [about page](https://civic-perks.org/a
 - **No local entity, currency or support line.** The app is operated from one place and offered in
   fourteen languages; a country that needs local invoicing, a local data-protection representative or
   a local moderator is not covered by this document.
-- **Coverage is still uneven.** 654,300 named places is a good cut, not a
+- **Coverage is still uneven.** 654,676 named places is a good cut, not a
   complete one, and a place nobody added is a place the app cannot show.
 
 ## The data behind this page
 
-- **Cut:** `mirror/countries-osm/pt/index.json`, 654,300 named places, taken 2026-12-05.
+- **Cut:** `mirror/countries-osm/pt/index.json`, 654,676 named places, taken 2026-12-08.
 - **Cells:** `osm-cells/` in [Civic-Perks/civic-perks-osm-pt](https://github.com/Civic-Perks/civic-perks-osm-pt) — the app answers a
   walk here from these cells before any live lookup.
 - **Live catalogue:** [`/api/countries`](https://civic-perks.org/api/countries) returns this country's row as JSON, and the
